@@ -175,7 +175,8 @@ and year.
 - **CAR applied the pandemic decree**: 30 business days was the most common deadline in 2020
   and 2021, and almost no 2021 deadline was set at 15.
 - CAR's on-time label measures against these recorded deadlines, which is why it reads 84%
-  while the legal reading gives 41% (52% if every term had been doubled).
+  while the legal reading gives 41%, or 52% if every term had been doubled
+  ([`q0_on_time_overall.sql`](../transform/analyses/q0_on_time_overall.sql)).
 
 ## 5. Where are complaints concentrated, and about which resource?
 
