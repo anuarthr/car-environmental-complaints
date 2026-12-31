@@ -48,8 +48,8 @@ filer, which the data does not record.
 Medians and p90 in business days; the query returns all 34 half-years.
 
 - **The slow tail is what changed most.** Until 2015, one complaint in ten took more than 200
-  business days, a year or more, and the mean ran at 1.7 to 3.7 times the median. From 2017 the
-  p90 stays between 45 and 98 business days.
+  business days, ten months or longer, and the mean ran at 1.7 to 3.8 times the median. From
+  2017 the p90 stays between 45 and 98 business days.
 - **The median follows the legal term.** It sat at 29 to 30 business days while the pandemic
   decree allowed 30, dropped to 15 in the half-year after its repeal, and is 15 again in the
   second half of 2025, which suggests answers are timed by the deadline (see question 3).
