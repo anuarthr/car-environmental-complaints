@@ -24,8 +24,10 @@ filer, which the data does not record.
   its slowest answers may be.
 - **198 answers and 30 deadlines are dated before their filing date.** They are left out of the
   measures they would distort.
-- **One date per answer.** A partial answer is followed by no second date, so the data cannot
-  say whether, or when, a complaint answered partially got a full answer.
+- **One date per answer.** CAR describes it as the date of the final, substantive answer, yet
+  complaints typed as partial have one too, and sooner than those answered in full. It is read
+  here as the date of the partial answer. No second date follows, so the data cannot say whether,
+  or when, a complaint answered partially got a full answer.
 
 ## 1. How long does CAR take to answer?
 
@@ -92,7 +94,12 @@ with more old complaints would otherwise look worse only because of its age.
 
 ## 3. Do partial answers inflate the on-time rate?
 
-[`q3_partial_answers.sql`](../transform/analyses/q3_partial_answers.sql).
+The law entitles the filer to a complete, substantive answer ("resolución completa y de fondo",
+[Ley 1755 de 2015](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334),
+article 13), so a partial one does not settle a complaint. CAR's label and the legal reading
+both count it as an answer all the same.
+
+[`q3_partial_answers.sql`](../transform/analyses/q3_partial_answers.sql), by type of answer.
 
 | Answer type | Complaints | Share | Median | On time, CAR's label | Within the legal term | On the recorded deadline day |
 |---|---:|---:|---:|---:|---:|---:|
@@ -101,8 +108,44 @@ with more old complaints would otherwise look worse only because of its age.
 | Otra | 3,757 | 5.0% | 12 | 93.0% | 83.6% | 9.1% |
 | Requerimiento | 53 | 0.1% | 69 | 100.0% | 13.2% | 0.0% |
 
-- **Yes, by about three points.** Partial answers come early and nearly always on time, so they
-  lift CAR's label from 80.8% for full answers alone to 84.1% overall.
+[`q3_partial_answers_by_year.sql`](../transform/analyses/q3_partial_answers_by_year.sql), by
+filing year. "Points added" is the rate minus the same rate without partial answers, taken
+before rounding. "Same office" compares each answer only with the others of its regional office
+and year.
+
+| Filed | Answered partially | On time, CAR's label | Without partial answers | Points added | Points added, same office |
+|---|---:|---:|---:|---:|---:|
+| 2009 | 75.3% | 59.2% | 42.7% | 16.5 | 15.7 |
+| 2010 | 83.3% | 78.3% | 63.3% | 15.0 | 17.0 |
+| 2011 | 65.0% | 81.0% | 69.2% | 11.9 | 12.8 |
+| 2012 | 5.2% | 81.6% | 80.6% | 1.0 | 0.9 |
+| 2013 | 9.3% | 83.0% | 81.6% | 1.4 | 1.6 |
+| 2014 | 31.2% | 77.6% | 68.3% | 9.3 | 5.7 |
+| 2015 | 37.4% | 79.9% | 68.4% | 11.6 | 5.9 |
+| 2016 | 16.8% | 74.5% | 69.7% | 4.8 | 3.7 |
+| 2017 | 16.3% | 85.7% | 82.9% | 2.8 | 1.8 |
+| 2018 | 26.0% | 90.1% | 86.6% | 3.5 | 2.6 |
+| 2019 | 31.6% | 90.4% | 86.1% | 4.4 | 3.1 |
+| 2020 | 23.5% | 91.1% | 88.5% | 2.6 | 1.1 |
+| 2021 | 22.6% | 88.9% | 85.7% | 3.2 | 1.6 |
+| 2022 | 24.5% | 89.9% | 86.8% | 3.2 | 1.7 |
+| 2023 | 14.1% | 84.7% | 82.2% | 2.5 | 1.8 |
+| 2024 | 8.0% | 88.4% | 87.4% | 1.0 | 0.8 |
+| 2025 | 4.4% | 91.3% | 90.9% | 0.4 | 0.3 |
+| All years | 26.3% | 84.1% | 81.7% | 2.4 | 4.0 |
+
+- **Yes, a lot at first and hardly at all now.** Partial answers come sooner than full ones and
+  are on time more often by CAR's label (90.8% against 80.8%), so they lift it. Within the same
+  office and year they add 4.0 points over the whole period: 13 to 17 from 2009 to 2011, when
+  most answers were partial, almost 6 in 2014 and 2015, and 0.3 in 2025. The first two years are
+  rough, since some offices gave only a handful of other answers to compare with.
+- **The simple difference misleads both ways.** Over all years it is 2.4 points, too low,
+  because most of the early answers were partial and CAR was late more often then. In 2014 and
+  2015 it is 9.3 and 11.6, too high, because the offices that gave more partial answers were
+  also the ones more often on time with the rest.
+- **They count for more in the legal reading.** 40.9% of all answers came within the legal term,
+  and 35.1% without the partial ones. Within the same office and year they add 6.0 points, and
+  between 7.1 and 12.5 in every year from 2016 to 2023.
 - **Full answers meet the legal term less than a third of the time** (31.5%).
 - **Full answers bunch on the deadline.** 6,262 are dated on the day of the recorded deadline,
   against 3,537 the day before and 1,144 the day after. Those deadlines are the legal term only
@@ -192,7 +235,8 @@ of these ten municipalities.
 
 - What rule sets the recorded deadlines of 41 to 48 business days, and the others beyond the
   legal term?
-- Did complaints answered partially get a full answer later, and when?
+- Is the date of a partial answer its own, or that of the final answer, as the column is
+  described? Did a full answer follow, and when?
 - What changed in the second half of 2025, when the median answer fell from 35 to 15 business
   days?
 - What is the `APLICAR` channel?
