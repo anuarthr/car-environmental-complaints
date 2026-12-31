@@ -12,10 +12,11 @@ complaints as answered on time. Measured against the legal term, the share is be
   <img src="docs/images/on-time-light.svg" alt="Line chart of the complaints answered on time, by half-year of filing from 2009 to 2025. CAR's label stays far above the share answered within the legal term in every half-year.">
 </picture>
 
-CAR judges each answer by a deadline it records for that complaint, and in every year since 2010
-most of those deadlines fall after the legal term: 15 business days, or 30 while the pandemic
-decree was in force. The share is a range because the law lets an authority take up to twice the
-term if it tells the filer, and the data does not say when CAR did
+CAR, the Corporación Autónoma Regional de Cundinamarca, judges each answer by a deadline it
+records for that complaint. In every year since 2010 most of those deadlines fall after the legal
+term: 15 business days, or 30 while the pandemic decree was in force. The share is a range
+because the law lets an authority take up to twice the term if it tells the filer, and the data
+does not say when CAR did
 ([query](transform/analyses/q0_on_time_overall.sql)).
 
 This project loads the 75,240 complaints CAR has published, filed from 2009 to 2025, into
@@ -71,11 +72,12 @@ flowchart TB
 
 | Workflow | When it runs | What it does |
 |---|---|---|
-| [CI](.github/workflows/ci.yml) | On each pull request | Lints and tests the code, then builds and tests the models in a dataset of its own |
+| [CI](.github/workflows/ci.yml) | On each pull request | Lints and tests the code, and builds and tests the models in a dataset of its own |
 | [Pipeline](.github/workflows/pipeline.yml) | On Mondays and on demand | Loads a release if there is a new one, then builds and tests the production models |
-| [Docs](.github/workflows/docs.yml) | After each Pipeline run | Publishes the dbt docs |
+| [Docs](.github/workflows/docs.yml) | After each successful Pipeline run | Publishes the dbt docs |
 
-The stack is dlt, BigQuery, dbt Core and GitHub Actions, with Python 3.12 managed by uv.
+The stack is [dlt](https://dlthub.com/), BigQuery, dbt Core and GitHub Actions, with Python 3.12
+managed by uv.
 [ADR 0001](docs/adr/0001-stack.md) compares each choice with its alternatives.
 
 ## Decisions worth a look

@@ -86,4 +86,4 @@ uv run python -m chart_build
 ```
 
 The tests fail when the chart or the headline stops matching the recorded results, and when a
-figure on the front page is not in the [findings](findings.md).
+figure about the data on the front page is not in the [findings](findings.md).
