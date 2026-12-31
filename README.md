@@ -54,7 +54,7 @@ measured on the release CAR published on 2026-11-10.
 ## How it works
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 28, "rankSpacing": 32}}}%%
+%%{init: {"flowchart": {"nodeSpacing": 28, "rankSpacing": 32, "wrappingWidth": 240}}}%%
 flowchart TB
     source["datos.gov.co<br>CAR complaints,<br>DANE municipality codes"]
     seeds["versioned seeds<br>holidays, lookups"]
