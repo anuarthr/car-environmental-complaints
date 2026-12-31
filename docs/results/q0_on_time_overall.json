@@ -1,0 +1,12 @@
+{
+  "node": "q0_on_time_overall",
+  "show": [
+    {
+      "released_on": "2026-11-10",
+      "complaints": 75042,
+      "pct_on_time_per_car": 84.1,
+      "pct_within_legal_term": 40.9,
+      "pct_within_double_term": 52.1
+    }
+  ]
+}

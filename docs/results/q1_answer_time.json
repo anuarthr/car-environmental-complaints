@@ -1,0 +1,311 @@
+{
+  "node": "q1_answer_time",
+  "show": [
+    {
+      "filed_half": "2009-H1",
+      "complaints": 1683,
+      "median_business_days": 34.0,
+      "p90_business_days": 306.0,
+      "mean_business_days": 127.4,
+      "pct_on_time_per_car": 56.5,
+      "pct_within_legal_term": 32.4
+    },
+    {
+      "filed_half": "2009-H2",
+      "complaints": 1831,
+      "median_business_days": 35.0,
+      "p90_business_days": 277.00000000000017,
+      "mean_business_days": 125.2,
+      "pct_on_time_per_car": 61.7,
+      "pct_within_legal_term": 31.5
+    },
+    {
+      "filed_half": "2010-H1",
+      "complaints": 1990,
+      "median_business_days": 34.0,
+      "p90_business_days": 238.2000000000001,
+      "mean_business_days": 117.2,
+      "pct_on_time_per_car": 73.5,
+      "pct_within_legal_term": 33.1
+    },
+    {
+      "filed_half": "2010-H2",
+      "complaints": 1624,
+      "median_business_days": 32.0,
+      "p90_business_days": 246.4000000000001,
+      "mean_business_days": 102.3,
+      "pct_on_time_per_car": 84.2,
+      "pct_within_legal_term": 37.0
+    },
+    {
+      "filed_half": "2011-H1",
+      "complaints": 1667,
+      "median_business_days": 34.0,
+      "p90_business_days": 331.0,
+      "mean_business_days": 126.3,
+      "pct_on_time_per_car": 82.4,
+      "pct_within_legal_term": 38.6
+    },
+    {
+      "filed_half": "2011-H2",
+      "complaints": 1324,
+      "median_business_days": 40.5,
+      "p90_business_days": 529.0,
+      "mean_business_days": 143.1,
+      "pct_on_time_per_car": 79.3,
+      "pct_within_legal_term": 36.2
+    },
+    {
+      "filed_half": "2012-H1",
+      "complaints": 1558,
+      "median_business_days": 28.5,
+      "p90_business_days": 288.30000000000007,
+      "mean_business_days": 107.2,
+      "pct_on_time_per_car": 82.7,
+      "pct_within_legal_term": 37.3
+    },
+    {
+      "filed_half": "2012-H2",
+      "complaints": 2144,
+      "median_business_days": 37.0,
+      "p90_business_days": 312.0,
+      "mean_business_days": 120.0,
+      "pct_on_time_per_car": 80.8,
+      "pct_within_legal_term": 30.8
+    },
+    {
+      "filed_half": "2013-H1",
+      "complaints": 1863,
+      "median_business_days": 40.0,
+      "p90_business_days": 331.0,
+      "mean_business_days": 116.0,
+      "pct_on_time_per_car": 83.5,
+      "pct_within_legal_term": 35.0
+    },
+    {
+      "filed_half": "2013-H2",
+      "complaints": 2110,
+      "median_business_days": 42.5,
+      "p90_business_days": 344.2000000000001,
+      "mean_business_days": 112.8,
+      "pct_on_time_per_car": 82.6,
+      "pct_within_legal_term": 38.5
+    },
+    {
+      "filed_half": "2014-H1",
+      "complaints": 2034,
+      "median_business_days": 48.0,
+      "p90_business_days": 347.70000000000005,
+      "mean_business_days": 113.9,
+      "pct_on_time_per_car": 76.9,
+      "pct_within_legal_term": 30.6
+    },
+    {
+      "filed_half": "2014-H2",
+      "complaints": 2223,
+      "median_business_days": 48.0,
+      "p90_business_days": 348.80000000000007,
+      "mean_business_days": 114.7,
+      "pct_on_time_per_car": 78.1,
+      "pct_within_legal_term": 32.1
+    },
+    {
+      "filed_half": "2015-H1",
+      "complaints": 1953,
+      "median_business_days": 52.0,
+      "p90_business_days": 275.8,
+      "mean_business_days": 101.8,
+      "pct_on_time_per_car": 78.8,
+      "pct_within_legal_term": 30.0
+    },
+    {
+      "filed_half": "2015-H2",
+      "complaints": 2328,
+      "median_business_days": 52.0,
+      "p90_business_days": 207.30000000000004,
+      "mean_business_days": 87.1,
+      "pct_on_time_per_car": 80.9,
+      "pct_within_legal_term": 32.0
+    },
+    {
+      "filed_half": "2016-H1",
+      "complaints": 2251,
+      "median_business_days": 41.0,
+      "p90_business_days": 153.0,
+      "mean_business_days": 62.0,
+      "pct_on_time_per_car": 76.9,
+      "pct_within_legal_term": 35.8
+    },
+    {
+      "filed_half": "2016-H2",
+      "complaints": 1998,
+      "median_business_days": 39.0,
+      "p90_business_days": 100.0,
+      "mean_business_days": 46.1,
+      "pct_on_time_per_car": 71.8,
+      "pct_within_legal_term": 25.3
+    },
+    {
+      "filed_half": "2017-H1",
+      "complaints": 1946,
+      "median_business_days": 34.0,
+      "p90_business_days": 70.0,
+      "mean_business_days": 35.6,
+      "pct_on_time_per_car": 82.2,
+      "pct_within_legal_term": 29.9
+    },
+    {
+      "filed_half": "2017-H2",
+      "complaints": 2176,
+      "median_business_days": 26.0,
+      "p90_business_days": 58.0,
+      "mean_business_days": 31.2,
+      "pct_on_time_per_car": 88.8,
+      "pct_within_legal_term": 43.4
+    },
+    {
+      "filed_half": "2018-H1",
+      "complaints": 2125,
+      "median_business_days": 24.0,
+      "p90_business_days": 55.0,
+      "mean_business_days": 30.5,
+      "pct_on_time_per_car": 89.6,
+      "pct_within_legal_term": 44.8
+    },
+    {
+      "filed_half": "2018-H2",
+      "complaints": 1992,
+      "median_business_days": 21.0,
+      "p90_business_days": 68.0,
+      "mean_business_days": 32.0,
+      "pct_on_time_per_car": 90.7,
+      "pct_within_legal_term": 46.3
+    },
+    {
+      "filed_half": "2019-H1",
+      "complaints": 2236,
+      "median_business_days": 15.0,
+      "p90_business_days": 55.0,
+      "mean_business_days": 27.3,
+      "pct_on_time_per_car": 91.9,
+      "pct_within_legal_term": 54.4
+    },
+    {
+      "filed_half": "2019-H2",
+      "complaints": 2495,
+      "median_business_days": 17.0,
+      "p90_business_days": 60.60000000000005,
+      "mean_business_days": 33.4,
+      "pct_on_time_per_car": 89.1,
+      "pct_within_legal_term": 47.6
+    },
+    {
+      "filed_half": "2020-H1",
+      "complaints": 1990,
+      "median_business_days": 29.0,
+      "p90_business_days": 95.0,
+      "mean_business_days": 42.1,
+      "pct_on_time_per_car": 91.9,
+      "pct_within_legal_term": 52.4
+    },
+    {
+      "filed_half": "2020-H2",
+      "complaints": 2188,
+      "median_business_days": 30.0,
+      "p90_business_days": 89.0,
+      "mean_business_days": 45.4,
+      "pct_on_time_per_car": 90.4,
+      "pct_within_legal_term": 53.3
+    },
+    {
+      "filed_half": "2021-H1",
+      "complaints": 1997,
+      "median_business_days": 30.0,
+      "p90_business_days": 98.0,
+      "mean_business_days": 48.1,
+      "pct_on_time_per_car": 88.0,
+      "pct_within_legal_term": 54.9
+    },
+    {
+      "filed_half": "2021-H2",
+      "complaints": 2137,
+      "median_business_days": 30.0,
+      "p90_business_days": 90.0,
+      "mean_business_days": 45.3,
+      "pct_on_time_per_car": 89.7,
+      "pct_within_legal_term": 55.1
+    },
+    {
+      "filed_half": "2022-H1",
+      "complaints": 2254,
+      "median_business_days": 29.0,
+      "p90_business_days": 79.0,
+      "mean_business_days": 34.6,
+      "pct_on_time_per_car": 91.3,
+      "pct_within_legal_term": 59.1
+    },
+    {
+      "filed_half": "2022-H2",
+      "complaints": 2609,
+      "median_business_days": 15.0,
+      "p90_business_days": 50.0,
+      "mean_business_days": 26.6,
+      "pct_on_time_per_car": 88.7,
+      "pct_within_legal_term": 51.5
+    },
+    {
+      "filed_half": "2023-H1",
+      "complaints": 2821,
+      "median_business_days": 26.0,
+      "p90_business_days": 60.0,
+      "mean_business_days": 30.6,
+      "pct_on_time_per_car": 86.6,
+      "pct_within_legal_term": 44.0
+    },
+    {
+      "filed_half": "2023-H2",
+      "complaints": 2902,
+      "median_business_days": 34.0,
+      "p90_business_days": 61.0,
+      "mean_business_days": 33.6,
+      "pct_on_time_per_car": 82.9,
+      "pct_within_legal_term": 34.7
+    },
+    {
+      "filed_half": "2024-H1",
+      "complaints": 3024,
+      "median_business_days": 37.0,
+      "p90_business_days": 70.0,
+      "mean_business_days": 35.6,
+      "pct_on_time_per_car": 87.7,
+      "pct_within_legal_term": 34.3
+    },
+    {
+      "filed_half": "2024-H2",
+      "complaints": 3282,
+      "median_business_days": 31.0,
+      "p90_business_days": 62.0,
+      "mean_business_days": 32.1,
+      "pct_on_time_per_car": 88.9,
+      "pct_within_legal_term": 38.8
+    },
+    {
+      "filed_half": "2025-H1",
+      "complaints": 3064,
+      "median_business_days": 35.0,
+      "p90_business_days": 58.70000000000007,
+      "mean_business_days": 33.4,
+      "pct_on_time_per_car": 88.7,
+      "pct_within_legal_term": 35.0
+    },
+    {
+      "filed_half": "2025-H2",
+      "complaints": 3223,
+      "median_business_days": 15.0,
+      "p90_business_days": 45.0,
+      "mean_business_days": 21.9,
+      "pct_on_time_per_car": 93.9,
+      "pct_within_legal_term": 57.8
+    }
+  ]
+}
