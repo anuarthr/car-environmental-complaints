@@ -32,7 +32,7 @@ select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
 
 [tool.ruff.lint.isort]
 # Tests are written before the package they import exists, so do not let ruff guess.
-known-first-party = ["calendar_build", "ingestion"]
+known-first-party = ["calendar_build", "chart_build", "ingestion"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

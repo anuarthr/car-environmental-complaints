@@ -25,6 +25,7 @@ uv run ruff check .          # lint
 uv run sqlfluff lint transform  # lint the dbt SQL (needs Google credentials)
 cd transform && uv run dbt build  # build and test the models in dev
 uv run python -m calendar_build  # regenerate the holiday seed
+uv run python -m chart_build     # redraw the chart on the front page
 ```
 
 ## How work is done here
