@@ -54,27 +54,19 @@ measured on the release CAR published on 2026-11-10.
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 28, "rankSpacing": 32}}}%%
 flowchart TB
-    subgraph source["datos.gov.co, Colombia's open data portal"]
-        car["CAR complaints"]
-        dane["DANE municipality codes"]
-    end
-    subgraph warehouse["BigQuery"]
-        raw[("raw<br>every release, as published")]
-        stg["staging<br>typed and cleaned"]
-        int["intermediate<br>business days and legal terms"]
-        marts[("marts<br>star schema and summaries")]
-    end
-    seeds["versioned seeds<br>holidays, municipality codes,<br>theme resources"]
-    queries["analysis queries<br>and findings"]
-    pages["dbt docs<br>on GitHub Pages"]
-    car -- "dlt, new releases only" --> raw
-    dane -- "dlt, new releases only" --> raw
-    raw --> stg --> int --> marts
-    seeds --> int
-    seeds --> marts
-    marts --> queries
-    marts --> pages
+    source["datos.gov.co<br>CAR complaints,<br>DANE municipality codes"]
+    seeds["versioned seeds<br>holidays, lookups"]
+    raw["raw, in BigQuery<br>every release as published"]
+    staging["staging<br>typed and cleaned"]
+    intermediate["intermediate<br>business days, legal terms"]
+    marts["marts<br>star schema, summaries"]
+    source -- "dlt, new releases only" --> raw
+    raw -- "dbt" --> staging --> intermediate --> marts
+    seeds --> intermediate & marts
+    marts --> queries["analysis queries<br>and findings"]
+    marts --> pages["dbt docs<br>on GitHub Pages"]
 ```
 
 | Workflow | When it runs | What it does |
